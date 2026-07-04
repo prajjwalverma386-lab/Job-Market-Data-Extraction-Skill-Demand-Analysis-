@@ -64,16 +64,7 @@ This project was built with AI assistance. My primary contribution was analytica
 
 AI was used as a coding and reasoning assistant for script generation, edge-case handling, refactoring, and documentation. I owned the business question, scoring logic, data-quality checks, target-job definitions, metric corrections, and final analytical decisions.
 
-## Tech stack
+## Skill Moat Analysis Overview
 
-Python, pandas, Playwright, requests, BeautifulSoup, CSV/JSON pipelines, rule-based text classification, audit tables, scoring formulas, and Excel/CSV outputs.
+![Skill Moat Overview](assets/Moat_overview.png)
 
-## Before uploading publicly
-
-Run:
-
-```bash
-python scripts/public_safety_check.py
-```
-
-Also manually confirm that no private browser profile, cookies, raw job dumps, private headers, or employer contact details are present.
