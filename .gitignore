@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# local/private scrape config
+headers_local.json
+config/headers_local.json
+cookies*.json
+*cookie*
+*token*
+*secret*
+
+# browser/session data
+browser_profile_chromium/
+browser_profile_brave/
+Default/
+Cache/
+Code Cache/
+Local Storage/
+Session Storage/
+Network/
+
+# raw scrape outputs / heavy generated data
+data/job_details_api_json*/
+data/raw*/
+data/full*/
+data/search_results*.csv
+*.pkl
+*.sqlite
+*.db
+logs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# private / raw scraping artifacts
+browser_profile_chromium/
+headers_local.json
+cookies*.json
+*raw*.json
+*raw*.csv
+*full_jd*.json
+*full_jd*.csv
