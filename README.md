@@ -1,3 +1,4 @@
+![Project Overview](assets/project_overview.png)
 # Job Market Skill Moat Engine
 
 AI-assisted analytics project that combines a Naukri job-information scraper with a skill-moat analysis workflow.
