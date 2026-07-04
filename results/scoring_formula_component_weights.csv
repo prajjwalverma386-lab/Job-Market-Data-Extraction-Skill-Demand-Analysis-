@@ -1,0 +1,10 @@
+Component,Weight_Pct,Primary_Source,Higher_Is_Better,Reason
+Target Demand Evidence,20,Stage 4R Target_Strong_Clean_Match_Rows_Final,True,Need enough real target jobs to matter.
+Company Breadth,15,"Stage 5 Unique_Companies, Top_Company_Share, Top_5_Company_Share",True,Broad company demand reduces repeated-posting inflation.
+Competition Advantage,15,Stage 5 Applications_Per_Opening_Median and Total_Ratio,True,Lower applicant pressure improves interview-call ROI.
+Domain Lock Freedom,7,Stage 6R Domain_Lock_Score_0_100,True,Avoid domain-heavy traps.
+Education Lock Freedom,6,Stage 6R Education_Lock_Score_0_100,True,Education filters strongly affect conversion.
+Experience Lock Freedom,6,Stage 6R Experience_Lock_Score_0_100,True,Entry/junior-friendly roles matter for conversion.
+Bundle / Multi-Skill Lock Freedom,11,Stage 7 Multi_Skill_Lock_Score_0_100,True,A moat requiring many new skills has slower ROI.
+Standalone / Profile Fit Evidence,15,Stage 7 Standalone_Evidence_Level + profile-adjusted new skill load,True,User needs early ROI without huge bundle lock.
+Evidence Confidence,5,Stage 5/6R/7 confidence labels and sparse flags,True,Low-confidence evidence should not dominate.

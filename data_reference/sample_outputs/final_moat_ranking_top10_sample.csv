@@ -1,0 +1,11 @@
+Final_Rank,Addon_or_Bundle,Final_Data_Derived_Score_0_100,Final_Tier,Target_Clean_Jobs,Unique_Companies,Applications_Per_Opening_Median,Competition_Label,Multi_Skill_Lock_Class,Final_Confidence_Group
+1,Jira / Agile Product Analytics,84.81,Tier A — strongest data-backed target,228,182,343.0,Moderate fresh applicant pressure,Medium-low multi-skill lock,High confidence
+2,Power Automate / Power Platform,77.03,Tier B — strong target with manageable caveats,83,73,284.5,Low fresh applicant pressure,Medium multi-skill lock,High confidence
+3,SAP Analytics / SAP BI,76.26,Tier B — strong target with manageable caveats,54,40,250.0,Low fresh applicant pressure,Medium multi-skill lock,High confidence
+4,Forecasting / Time-Series Analytics,75.02,Tier B — strong target with manageable caveats,75,66,433.58,Moderate fresh applicant pressure,Medium multi-skill lock,High confidence
+5,Salesforce Reporting / CRM Analytics,72.41,Tier B — strong target with manageable caveats,37,30,915.0,High fresh applicant pressure,Medium multi-skill lock,Medium confidence
+6,VBA / Excel Macros,71.79,Tier B — strong target with manageable caveats,91,78,705.0,Moderate fresh applicant pressure,Medium-low multi-skill lock,High confidence
+7,Tableau,71.48,Tier B — strong target with manageable caveats,266,223,456.64,Moderate fresh applicant pressure,Medium multi-skill lock,High confidence
+8,Oracle SQL / PL-SQL,68.69,Tier C — conditional target / verify caveats,48,42,357.0,Moderate fresh applicant pressure,Medium multi-skill lock,Medium confidence
+9,Python Analytics Automation,64.67,Tier C — conditional target / verify caveats,291,246,653.4,Moderate fresh applicant pressure,High multi-skill lock,High confidence
+10,Google Analytics / GA4,62.9,Tier C — conditional target / verify caveats,34,30,214.67,Low fresh applicant pressure,High multi-skill lock,Medium confidence

@@ -1,0 +1,31 @@
+keyword,category,type,priority,enabled,page_cap,notes
+Power BI,core_analytics,tool,1,yes,25,core analytics base
+SQL,core_analytics,language,1,yes,25,core analytics base
+Python,core_analytics,language,1,yes,25,core analytics base
+Advanced Excel,core_analytics,tool,1,yes,25,core analytics base
+Tableau,core_analytics,tool,1,yes,25,core analytics base
+DAX,core_analytics,language,1,yes,25,Power BI moat
+Power Query,core_analytics,tool,1,yes,25,Power BI Excel moat
+Power Pivot,core_analytics,tool,1,yes,25,Excel BI moat
+SQL Server,core_analytics,tool,1,yes,25,database analytics
+MySQL,core_analytics,tool,1,yes,25,database analytics
+PostgreSQL,core_analytics,tool,1,yes,25,database analytics
+Oracle SQL,core_analytics,tool,1,yes,25,database analytics
+Pandas,core_analytics,library,1,yes,25,Python analytics
+NumPy,core_analytics,library,1,yes,25,Python analytics
+Jupyter,core_analytics,tool,2,yes,25,Python analytics
+Excel VBA,automation_excel,tool_skill,1,yes,30,Excel automation moat
+VBA,automation_excel,tool_skill,1,yes,30,Excel automation moat
+Macros,automation_excel,tool_skill,1,yes,30,Excel automation moat
+Office Scripts,automation_excel,tool_skill,2,yes,30,modern Excel automation
+Google Apps Script,automation_excel,tool_skill,2,yes,30,spreadsheet automation
+SharePoint,automation_excel,platform,2,yes,30,business workflow system
+SharePoint Online,automation_excel,platform,2,yes,30,business workflow system
+Microsoft Lists,automation_excel,platform,3,yes,30,Microsoft business app
+Power Automate,low_code_automation,tool,1,yes,30,high ROI adjacent expansion
+Power Apps,low_code_automation,tool,1,yes,30,high ROI adjacent expansion
+Power Platform,low_code_automation,platform,1,yes,30,high ROI adjacent expansion
+Power Automate Desktop,low_code_automation,tool,2,yes,30,desktop automation
+Dataverse,low_code_automation,platform,2,yes,30,Power Platform data layer
+Retool,internal_tools,tool,2,yes,30,internal tools builder
+AppSheet,internal_tools,tool,2,yes,30,low code app builder
